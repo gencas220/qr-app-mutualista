@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mutualista Ambato — Descarga nuestra App</title>
+  <!-- Opcional: Smart App Banner iOS (muestra banner en Safari)
+       Sustituye app-id si lo deseas mostrar -->
+  <meta name="apple-itunes-app" content="app-id=6740339616" />
+
+  <style>
+    :root{
+      /* Paleta enfocada en naranja institucional */
+      --brand-orange: #E85D0C;      /* naranja principal */
+      --brand-orange-2: #F47A00;    /* naranja claro/acento */
+      --brand-burnt:  #C24E09;      /* naranja oscuro/sombra */
+      --brand-yellow: #FFC300;      /* acento desde el ícono */
+      --ink:#1B1B1B;                /* texto oscuro accesible */
+      --bg:#FFF7F1;                 /* fondo cálido claro */
+      --white:#ffffff;
+      --radius-xl: 18px;
+      --radius-2xl: 28px;
+      --shadow-3d: 0 10px 0 var(--brand-burnt), 0 18px 24px rgba(0,0,0,.18);
+      --shadow-soft: 0 12px 30px rgba(12,62,125,.25);
+    }
+    *{box-sizing:border-box}
+    html,body{
+      margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Noto Sans", Ubuntu, Cantarell, "Fira Sans", "Droid Sans", sans-serif;
+      color:var(--ink);
+      background:
+        radial-gradient(1200px 1200px at 120% -20%, rgba(244,122,0,.10), transparent 60%),
+        radial-gradient(1000px 1000px at -20% 120%, rgba(232,93,12,.12), transparent 60%),
+        var(--bg);
+      display:grid; place-items:center;
+      padding:24px;
+    }
+    .card{
+      width:min(720px, 96vw);
+      background:var(--white);
+      border-radius:var(--radius-2xl);
+      box-shadow: var(--shadow-soft);
+      overflow:hidden;
+    }
+    header{
+      background: linear-gradient(135deg, var(--brand-orange), var(--brand-orange-2) 60%);
+      color:white; padding:32px 28px 28px; position:relative;
+    }
+    header .brand{
+      display:flex; align-items:center; gap:14px;
+    }
+    .logo{
+      width:clamp(48px,12vw,72px); height:clamp(48px,12vw,72px);
+      border-radius:18px; background:var(--white);
+      box-shadow: inset 0 0 0 4px rgba(232,93,12,.08);
+      display:grid; place-items:center; overflow:hidden;
+    }
+    .logo img{width:100%; height:100%; object-fit:cover;}
+    h1{margin:6px 0 4px; font-size:clamp(20px, 3.3vw, 32px)}
+    p.sub{margin:0; opacity:.92}
+
+    main{padding:28px; display:grid; gap:22px}
+    .hint{background:#0c3e7d10; color:#0C3E7D; border:1px dashed #0C3E7D33; padding:12px 14px; border-radius:12px; font-size:14px}
+
+    .btns{display:grid; grid-template-columns:1fr; gap:18px}
+    @media (min-width:560px){ .btns{ grid-template-columns:1fr 1fr } }
+
+    .btn{
+      position:relative; display:flex; align-items:center; justify-content:center; gap:10px;
+      padding:18px 16px; border-radius:var(--radius-xl); text-decoration:none; color:white;
+      transform: translateY(0); transition: transform .12s ease, box-shadow .12s ease;
+      user-select:none; -webkit-tap-highlight-color: transparent; font-weight:700; font-size:16px;
+    }
+    .btn span.small{font-weight:600; opacity:.92; font-size:14px}
+
+    .btn.android{ background:linear-gradient(180deg, var(--brand-orange-2), var(--brand-orange)); box-shadow: var(--shadow-3d); }
+    .btn.ios{ background:linear-gradient(180deg, var(--brand-orange), var(--brand-burnt)); box-shadow: 0 10px 0 var(--brand-burnt), 0 18px 24px rgba(0,0,0,.18);}  
+
+    .btn:active{ transform: translateY(4px); box-shadow: 0 6px 0 rgba(0,0,0,.35), 0 10px 14px rgba(0,0,0,.22) }
+
+    .store-badges{display:flex; gap:10px; justify-content:center; flex-wrap:wrap; opacity:.9}
+    .disclaimer{font-size:12px; opacity:.7; text-align:center}
+
+    footer{padding:6px 18px 18px; text-align:center; font-size:12px; opacity:.7}
+  </style>
+</head>
+<body>
+  <section class="card" role="region" aria-label="Descarga App Mutualista Ambato">
+    <header>
+      <div class="brand">
+        <div class="logo"><img src="LOGO-AIOS.png" alt="Mutualista Ambato" loading="eager"></div>
+        <div>
+          <h1>Descarga la App Mutualista Ambato</h1>
+          <p class="sub">Te llevamos automáticamente a tu tienda. Si no ocurre, elige tu plataforma:</p>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div class="btns">
+        <a id="btn-android" class="btn android" href="#">
+          <!-- Android SVG -->
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M17.6 9.48l1.42-2.46a.5.5 0 00-.87-.5l-1.45 2.5a7.52 7.52 0 00-7.38 0L6.87 6.52a.5.5 0 00-.87.5L7.42 9.48A6.49 6.49 0 006 13.5V19a1 1 0 001 1h1a1 1 0 001-1v-4h6v4a1 1 0 001 1h1a1 1 0 001-1v-5.5a6.49 6.49 0 00-1.4-4.02zM9 11a1 1 0 110-2 1 1 0 010 2zm6 0a1 1 0 110-2 1 1 0 010 2z" fill="currentColor"/></svg>
+          Google Play <span class="small">(Android)</span>
+        </a>
+        <a id="btn-ios" class="btn ios" href="#">
+          <!-- Apple SVG -->
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M16.365 1.43c0 1.14-.45 2.2-1.17 3.02-.75.84-1.98 1.48-3.05 1.4-.12-1.1.46-2.26 1.2-3.05.79-.85 2.14-1.47 3.02-1.37zM20.56 17.2c-.58 1.35-.86 1.95-1.62 3.15-1.05 1.64-2.53 3.68-4.36 3.7-1.62.02-2.04-1.09-4.25-1.08-2.21.01-2.67 1.1-4.28 1.08-1.83-.02-3.22-1.86-4.27-3.5C.38 17.9-.83 13.28 1.37 10.1c1.22-1.78 3.16-2.9 5.35-2.93 2.08-.04 3.95 1.4 4.25 1.4.3 0 2.03-1.72 4.2-1.46.71.03 2.72.29 3.99 2.2-.1.06-2.39 1.4-2.37 4.19.02 3.34 2.9 4.45 2.9 4.45z" fill="currentColor"/></svg>
+          App Store <span class="small">(iOS)</span>
+        </a>
+      </div>
+
+      <div class="hint" id="hint-inapp" hidden>
+        Parece que abriste este enlace dentro de otra app (Instagram/WhatsApp). Si no te redirige, toca el botón de tu plataforma o abre en el navegador del sistema (Safari/Chrome).
+      </div>
+
+      <div class="store-badges" aria-hidden="true">
+        <!-- Enlaces directos como respaldo visual -->
+        <a href="https://play.google.com/store/apps/details?id=ec.com.bankingly.EC_MutualistaAmbato&hl=es">Ir a Google Play</a>
+        ·
+        <a href="https://apps.apple.com/ec/app/mutualista-ambato-app/id6740339616">Ir a App Store</a>
+      </div>
+
+      <p class="disclaimer">Si no te redirige automáticamente en 2 segundos, usa los botones.</p>
+    </main>
+    <footer>
+      © Mutualista Ambato — Todos los derechos reservados
+    </footer>
+  </section>
+
+  <script>
+    (function(){
+      const PLAY = "https://play.google.com/store/apps/details?id=ec.com.bankingly.EC_MutualistaAmbato&hl=es";
+      const APP_STORE = "https://apps.apple.com/ec/app/mutualista-ambato-app/id6740339616";
+      const ANDROID_INTENT = "intent://inicio#Intent;scheme=mutualistaambato;package=ec.com.bankingly.EC_MutualistaAmbato;S.browser_fallback_url=" + encodeURIComponent(PLAY) + ";end";
+      const IOS_SCHEME = "mutualistaambato://inicio";
+
+      const ua = (navigator.userAgent || navigator.vendor || window.opera).toLowerCase();
+      const isAndroid = /android/.test(ua);
+      const isIOS = /(iphone|ipad|ipod)/.test(ua);
+      const isInApp = /(fbav|fban|instagram|line|micromessenger|twitter|snapchat)/.test(ua);
+
+      // Botones
+      const bAndroid = document.getElementById('btn-android');
+      const bIOS = document.getElementById('btn-ios');
+      const hint = document.getElementById('hint-inapp');
+
+      bAndroid.href = isAndroid ? ANDROID_INTENT : PLAY;
+      bIOS.href = isIOS ? IOS_SCHEME : APP_STORE;
+
+      if (isInApp) hint.hidden = false;
+
+      // Auto-redirect suave con fallback
+      if (isIOS){
+        const start = Date.now();
+        window.location = IOS_SCHEME;
+        setTimeout(function(){ if (Date.now()-start < 1500) window.location = APP_STORE; }, 1200);
+      } else if (isAndroid){
+        window.location = ANDROID_INTENT;
+      }
+    })();
+  </script>
+</body>
+</html>
